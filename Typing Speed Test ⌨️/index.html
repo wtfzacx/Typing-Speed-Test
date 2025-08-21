@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Typing Speed Test</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div class="title">Typing Speed Test <span class="kbd">⌨️</span></div>
+      <div class="controls">
+        <button id="newText">New Text</button>
+        <button id="restart">Restart</button>
+        <button id="time15">15s</button>
+        <button id="time30" class="primary">30s</button>
+        <button id="time60">60s</button>
+      </div>
+    </header>
+
+    <div class="stats">
+      <div class="stat">
+        <div class="label">WPM</div>
+        <div class="value" id="wpm">0</div>
+      </div>
+      <div class="stat">
+        <div class="label">Accuracy</div>
+        <div class="value" id="accuracy">100%</div>
+      </div>
+      <div class="stat">
+        <div class="label">Errors</div>
+        <div class="value" id="errors">0</div>
+      </div>
+      <div class="stat">
+        <div class="label">Time</div>
+        <div class="value" id="time">30</div>
+      </div>
+    </div>
+
+    <div class="textbox" id="textbox">
+      <div id="caret" class="caret" style="left:0; top:10px;"></div>
+      <div class="words" id="words"></div>
+    </div>
+
+    <input id="ghostInput" class="hidden-input" autocomplete="off" autocapitalize="none" spellcheck="false" />
+
+    <div class="footer">
+      <div>Press any key to start. Focus the area by clicking inside the box.</div>
+      <div>Backspace to correct mistakes • Ends when time hits 0</div>
+    </div>
+
+    <div class="sample">
+      Tips: Aim for steady rhythm. Accuracy first, speed follows. Refresh text anytime with “New Text”.
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
